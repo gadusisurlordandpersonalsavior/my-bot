@@ -6,7 +6,7 @@
 // Example: 923001234567
 // Please enter you number below for auto pairing code sending
 // ═══════════════════════════════════════════════
-const BOT_NUMBER = '';
+const BOT_NUMBER = '2349023040679';
 
 // ═══════════════════════════════════════════════
 // 🔑 SESSION ID (optional) — from the Al-Jin session site
